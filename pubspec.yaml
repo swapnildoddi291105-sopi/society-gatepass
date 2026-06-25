@@ -1,0 +1,47 @@
+name: gatepass_app
+description: "GatePass Apartment Visitor Management System with Supabase integration."
+# The following line prevents the package from being accidentally published to pub.dev.
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.12.2
+
+# Dependencies specify other packages that your package needs in order to work.
+dependencies:
+  flutter:
+    sdk: flutter
+
+  mobile_scanner: ^6.0.0
+
+  # The following adds the Cupertino Icons font to your application.
+  cupertino_icons: ^1.0.8
+
+  # State Management & Navigation Routing
+  flutter_riverpod: ^2.5.1
+  go_router: ^14.2.0
+
+  # Supabase Backend Integration
+  supabase_flutter: ^2.15.0
+
+  # Firebase Core Framework (For push notification messaging infrastructure)
+  firebase_core: ^3.1.0
+  firebase_messaging: ^15.1.0
+
+  # System Utilities
+  uuid: ^4.3.3
+  intl: ^0.19.0
+  qr_flutter: ^4.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # Recommended lints to encourage good coding practices
+  flutter_lints: ^6.0.0
+
+# For information on the generic Dart part of this file, see https://dart.dev/tools/pub/pubspec
+flutter:
+  # Ensures that the Material Icons font is included with your application.
+  uses-material-design: true

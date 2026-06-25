@@ -1,0 +1,86 @@
+# ── Flutter/Dart ────────────────────────────────────────────────
+.dart_tool/
+.packages
+build/
+*.iml
+.metadata
+pubspec.lock
+flutter-plugins
+flutter-plugins-dependencies
+
+# ── Android ───────────────────────────────────────────────────
+**/android/**/gradle-wrapper.jar
+**/android/.gradle
+**/android/captures/
+**/android/gradlew
+**/android/gradlew.bat
+**/android/local.properties
+**/android/**/GeneratedPluginRegistrant.java
+**/android/**/GeneratedPluginRegistrant.dart
+**/android/app/debug/
+**/android/app/profile/
+**/android/app/release/
+*.keystore
+*.jks
+keystore.properties
+*.apk
+*.aab
+
+# ── iOS / macOS ───────────────────────────────────────────────
+**/ios/**/*.mode1v3
+**/ios/**/*.mode2v3
+**/ios/**/*.moved-aside
+**/ios/**/*.pbxuser
+**/ios/**/*.perspectivev3
+**/ios/**/*sync/
+**/ios/**/.sconsign.dblite
+**/ios/**/.tags*
+**/ios/**/.vagrant/
+**/ios/**/DerivedData/
+**/ios/**/Icon?
+**/ios/**/Pods/
+**/ios/**/.symlinks/
+**/ios/**/Podfile.lock
+**/macos/Pods/
+
+# ── Web ────────────────────────────────────────────────────────
+**/web/**/*.dart.js
+**/web/**/*.info.json
+**/web/**/*.js
+**/web/**/*.js.deps
+**/web/**/*.js.map
+
+# ── Windows ────────────────────────────────────────────────────
+**/windows/flutter/generated_plugin_registrant.cc
+**/windows/flutter/generated_plugin_registrant.h
+**/windows/flutter/generated_plugins.cmake
+
+# ── Linux ──────────────────────────────────────────────────────
+**/linux/flutter/generated_plugin_registrant.cc
+**/linux/flutter/generated_plugin_registrant.h
+**/linux/flutter/generated_plugins.cmake
+
+# ── Firebase ───────────────────────────────────────────────────
+**/android/app/google-services.json
+**/ios/Runner/GoogleService-Info.plist
+
+# ── Environment & Secrets ──────────────────────────────────────
+.env
+.env.*
+!.env.example
+
+# ── IDE ────────────────────────────────────────────────────────
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# ── OS ─────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Misc ───────────────────────────────────────────────────────
+*.log
+*.class
